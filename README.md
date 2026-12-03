@@ -8,7 +8,7 @@ L'objectif principal est de permettre aux étudiants de :
 - Automatiser le **build** du projet (Maven + npm)
 - Exécuter des **tests unitaires** (si disponibles)
 - Générer un **livrable** déployable
-
+- test
 ---
 
 ## 📁 Structure du projet
